@@ -31,8 +31,7 @@ My goal is to create amazing interfaces while using technology to open doors, es
 
 ## 📈 Soft & Sweet Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juliasena&show_icons=true&theme=rose" alt="Julia's GitHub stats" />
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliasena&layout=compact&theme=rose" alt="Top Languages" />
 </p>
 
