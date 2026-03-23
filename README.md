@@ -12,18 +12,17 @@ My goal is to create amazing interfaces while using technology to open doors, es
 
 ## 🌻 A Little About Me
 
-* 💻 **Front-end:** Passionate about building beautiful and functional interfaces with **React** and **VTEX IO**.
+* 💻 **Front-end:** Passionate about building beautiful and functional interfaces.
 * 🤖 **AI Enthusiast:** Constantly learning and exploring how Artificial Intelligence can transform the digital world.
-* 🚀 **Empowering Girls in STEAM:** Project Manager focused on social impact, helping girls thrive in Science, Tech, Engineering, Arts, and Math.
-* ☕ **Coffee Lover:** I believe great idea starts with a good cup of coffee.
-  
+* 🚀 **Project Manager | Women in STEAM Initiative:** Project Manager at a non-profit promoting diversity and inclusion for women in STEAM.
+* ☕ **Coffee Lover:** I believe every great idea starts with a good cup of coffee.
 ---
 
 ## 🛠️ My Digital Toolbox
 
 | Focus Area | Technologies & Tools |
 | :--- | :--- |
-| **Project & Leadership** | ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white) |
+| **Project & Leadership** | Project Management · Team Coordination · Communication · Problem Solving |
 | **Front-end** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![VTEX](https://img.shields.io/badge/VTEX-f71963?style=for-the-badge&logo=vtex&logoColor=white) |
 | **Logic & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
